@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6.0",
-  "downloadUrl": "https://github.com/gojogm/noor-al-kalima-updates/releases/download/v1.6.0/NoorAlKalima-user-1.6.0.apk",
+  "versionCode": 8,
+  "versionName": "1.7.0",
+  "downloadUrl": "https://github.com/gojogm/noor-al-kalima-updates/releases/download/v1.7.0/NoorAlKalima-user-1.7.0.apk",
   "forceUpdate": false,
-  "message": "إضافة وضع التركيز وتحسين تجربة القراءة"
-}\n
+  "message": "تحسين تجربة غوجو، وتطوير الإشعارات وعرض محتواها كاملًا، وتحسين الواجهة."
+}
